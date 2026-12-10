@@ -2,7 +2,7 @@
 
 ## About me
 - **Name:** Charles Castillo
-- **Section:** BSCS 3213L - [Insert Section]
+- **Section:** BSCS 3213L - 9413
 - **Course Goal:** Master collaborative Git workflows, automated testing, and clean software engineering practices for building reliable data-driven applications.
 
 ## Project idea
